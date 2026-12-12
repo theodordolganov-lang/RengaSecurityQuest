@@ -2,4 +2,8 @@ __pycache__/
 .venv/
 backups/
 *.rnp
-*.log
+*.rnp~
+*.bak
+bin/
+obj/
+.vs/
