@@ -1,10 +1,5 @@
 __pycache__/
 .venv/
-bin/
-obj/
-.vs/
-*.rnp~
-*.bak
+backups/
 *.rnp
-logs/
-reports/
+*.log
