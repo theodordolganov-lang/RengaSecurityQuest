@@ -6,3 +6,5 @@ obj/
 *.rnp~
 *.bak
 *.rnp
+logs/
+reports/
