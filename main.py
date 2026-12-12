@@ -116,6 +116,7 @@ def remediate_vulnerabilities():
         
         # Получаем список ID уязвимых объектов из отчета
         vulnerable_ids = [obj["id"] for obj in report_data["vulnerable_objects"]]
+	
         
         for i in range(count):
             obj = objects.GetByIndex(i)
@@ -280,7 +281,7 @@ def analyze_renga_model():
 # ==========================================
 if __name__ == "__main__":
     print("\n--- НАЧАЛО РАБОТЫ СКРИПТА ---")
-    MODEL_PATH = "security_audit_model.rnp" 
+    MODEL_PATH = r"C:\RengaSecurityQuest\backups\security_audit_model_backup.rnp" 
     
     # 1. Бэкап
     backup_model(MODEL_PATH)
